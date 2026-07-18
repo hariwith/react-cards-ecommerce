@@ -59,9 +59,9 @@ Start the development server:
 npm run dev
 ```
 
-## 📸 Preview
 
-_Add a screenshot of the application here._
+
+
 
 ## 👨‍💻 Author
 
